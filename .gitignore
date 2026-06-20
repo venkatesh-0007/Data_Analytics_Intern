@@ -1,0 +1,11 @@
+# macOS system files
+.DS_Store
+
+# Python files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Office document temp files
+~$*
